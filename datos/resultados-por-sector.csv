@@ -1,0 +1,10 @@
+sector,dominios,sin_dmarc,p_none,sin_proteccion_efectiva,porcentaje_sin_proteccion
+"Belleza, salud y farmacia",15,2,5,7,47
+"Libros, ocio y juguetes",9,1,2,3,33
+"Hogar, bricolaje y deporte",14,0,4,4,29
+Grandes almacenes y marketplaces,9,0,2,2,22
+Viajes y transporte,9,0,2,2,22
+Electrónica y tecnología,14,1,2,3,21
+Supermercados y alimentación,14,2,1,3,21
+Moda y complementos,29,2,2,4,14
+Total,113,8,20,28,25
